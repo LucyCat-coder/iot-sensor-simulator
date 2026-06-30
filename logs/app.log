@@ -1,0 +1,513 @@
+{"timestamp": "2026-06-29T22:02:17.637173Z", "level": "INFO", "module": "main", "message": "Sensor generator started, update interval: 3s"}
+{"timestamp": "2026-06-29T22:02:27.494443Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 24.04 %"}
+{"timestamp": "2026-06-29T22:02:30.754967Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1013.91 hPa"}
+{"timestamp": "2026-06-29T22:02:30.803746Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T22:02:37.647390Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 1086.1 ppm"}
+{"timestamp": "2026-06-29T22:02:40.855346Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T22:02:54.489599Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 9.45 \u00b0C"}
+{"timestamp": "2026-06-29T22:02:54.606947Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1013.83 hPa"}
+{"timestamp": "2026-06-29T22:02:58.176732Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 58.79 %"}
+{"timestamp": "2026-06-29T22:03:11.627695Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 59.88 %"}
+{"timestamp": "2026-06-29T22:03:39.696991Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1016.36 hPa"}
+{"timestamp": "2026-06-29T22:03:46.903925Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 17.76 %"}
+{"timestamp": "2026-06-29T22:03:53.326963Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 12.98 %"}
+{"timestamp": "2026-06-29T22:03:56.488410Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 8.2 \u00b0C"}
+{"timestamp": "2026-06-29T22:03:56.642111Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 966.35 ppm"}
+{"timestamp": "2026-06-29T22:04:03.236736Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 26.85 \u00b0C"}
+{"timestamp": "2026-06-29T22:04:30.692903Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T22:04:51.692159Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 877.36 ppm"}
+{"timestamp": "2026-06-29T22:04:58.619864Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1017.65 hPa"}
+{"timestamp": "2026-06-29T22:05:19.711044Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 73.53 %"}
+{"timestamp": "2026-06-29T22:06:26.514322Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 2.72 \u00b0C"}
+{"timestamp": "2026-06-29T22:06:51.058148Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 19.15 %"}
+{"timestamp": "2026-06-29T22:06:54.929025Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1023.55 hPa"}
+{"timestamp": "2026-06-29T22:07:12.690124Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 70.46 %"}
+{"timestamp": "2026-06-29T22:07:15.898577Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 16.87 %"}
+{"timestamp": "2026-06-29T22:07:22.736451Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 14.59 %"}
+{"timestamp": "2026-06-29T22:07:41.085899Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 875.82 ppm"}
+{"timestamp": "2026-06-29T22:08:22.348816Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 2.93 \u00b0C"}
+{"timestamp": "2026-06-29T22:08:22.444676Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 992.76 hPa"}
+{"timestamp": "2026-06-29T22:08:48.057875Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 992.56 hPa"}
+{"timestamp": "2026-06-29T22:09:01.003836Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 989.45 hPa"}
+{"timestamp": "2026-06-29T22:09:23.992958Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 59.33 %"}
+{"timestamp": "2026-06-29T22:09:51.630201Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 3.42 \u00b0C"}
+{"timestamp": "2026-06-29T22:09:59.348415Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 5.51 \u00b0C"}
+{"timestamp": "2026-06-29T22:10:02.575910Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 6.06 \u00b0C"}
+{"timestamp": "2026-06-29T22:10:19.153331Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 990.5 hPa"}
+{"timestamp": "2026-06-29T22:10:30.278997Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 17.73 %"}
+{"timestamp": "2026-06-29T22:10:46.590682Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 986.08 hPa"}
+{"timestamp": "2026-06-29T22:11:01.042221Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 6.4 \u00b0C"}
+{"timestamp": "2026-06-29T22:11:04.345872Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1022.21 hPa"}
+{"timestamp": "2026-06-29T22:11:14.813876Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T22:11:25.278070Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 66.92 %"}
+{"timestamp": "2026-06-29T22:11:32.353389Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 58.34 %"}
+{"timestamp": "2026-06-29T22:11:42.835465Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 17.23 %"}
+{"timestamp": "2026-06-29T22:11:57.364556Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 991.09 hPa"}
+{"timestamp": "2026-06-29T22:12:07.487438Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1019.67 hPa"}
+{"timestamp": "2026-06-29T22:12:21.201755Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 7.54 \u00b0C"}
+{"timestamp": "2026-06-29T22:12:44.987071Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 808.79 ppm"}
+{"timestamp": "2026-06-29T22:12:51.919686Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T22:13:17.323881Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1018.92 hPa"}
+{"timestamp": "2026-06-29T22:13:21.346749Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 73.03 %"}
+{"timestamp": "2026-06-29T22:13:42.788993Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 829.79 ppm"}
+{"timestamp": "2026-06-29T22:14:12.165712Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 60.92 %"}
+{"timestamp": "2026-06-29T22:15:00.251964Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 3.99 \u00b0C"}
+{"timestamp": "2026-06-29T22:15:21.711867Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T22:15:35.331414Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1015.19 hPa"}
+{"timestamp": "2026-06-29T22:15:39.134574Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T22:16:11.255347Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T22:16:32.118385Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1017.83 hPa"}
+{"timestamp": "2026-06-29T22:16:39.528785Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 790.15 ppm"}
+{"timestamp": "2026-06-29T22:16:49.204861Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1017.85 hPa"}
+{"timestamp": "2026-06-29T22:16:55.819593Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 6.89 \u00b0C"}
+{"timestamp": "2026-06-29T22:17:02.260973Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 7.4 \u00b0C"}
+{"timestamp": "2026-06-29T22:17:12.545683Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T22:17:56.776091Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 18.14 %"}
+{"timestamp": "2026-06-29T22:18:21.003295Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 59.15 %"}
+{"timestamp": "2026-06-29T22:18:41.571778Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 984.68 hPa"}
+{"timestamp": "2026-06-29T22:19:01.587884Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 3.75 \u00b0C"}
+{"timestamp": "2026-06-29T22:19:01.637637Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 57.7 %"}
+{"timestamp": "2026-06-29T22:19:59.539240Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 990.44 hPa"}
+{"timestamp": "2026-06-29T22:20:02.849371Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 988.33 hPa"}
+{"timestamp": "2026-06-29T22:20:23.588838Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 60.6 %"}
+{"timestamp": "2026-06-29T22:20:30.539729Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 26.11 \u00b0C"}
+{"timestamp": "2026-06-29T22:20:30.693909Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T22:20:34.113000Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 3.1 \u00b0C"}
+{"timestamp": "2026-06-29T22:20:51.125722Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 990.25 hPa"}
+{"timestamp": "2026-06-29T22:20:58.328835Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 994.15 hPa"}
+{"timestamp": "2026-06-29T22:21:01.493138Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 24.66 %"}
+{"timestamp": "2026-06-29T22:21:01.597283Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T22:21:04.924699Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T22:21:18.731716Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 59.85 %"}
+{"timestamp": "2026-06-29T22:21:25.168508Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 27.37 \u00b0C"}
+{"timestamp": "2026-06-29T22:21:35.416741Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 61.98 %"}
+{"timestamp": "2026-06-29T22:21:46.141876Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1018.89 hPa"}
+{"timestamp": "2026-06-29T22:22:20.627867Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 28.39 \u00b0C"}
+{"timestamp": "2026-06-29T22:22:44.877841Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T22:23:53.759261Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T22:24:12.045455Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 23.81 %"}
+{"timestamp": "2026-06-29T22:25:06.517055Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 23.95 %"}
+{"timestamp": "2026-06-29T22:25:23.370478Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 5.01 \u00b0C"}
+{"timestamp": "2026-06-29T22:25:23.535333Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 1018.07 ppm"}
+{"timestamp": "2026-06-29T22:25:31.384098Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 31.74 \u00b0C"}
+{"timestamp": "2026-06-29T22:25:45.064108Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T22:26:42.222868Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 26.48 \u00b0C"}
+{"timestamp": "2026-06-29T22:26:42.319011Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 993.65 hPa"}
+{"timestamp": "2026-06-29T22:26:56.459314Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 9.8 \u00b0C"}
+{"timestamp": "2026-06-29T22:27:00.021653Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 988.7 hPa"}
+{"timestamp": "2026-06-29T22:27:15.956507Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1017.91 hPa"}
+{"timestamp": "2026-06-29T22:27:30.379505Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T22:27:44.091445Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 25.13 \u00b0C"}
+{"timestamp": "2026-06-29T22:27:54.303816Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 3.01 \u00b0C"}
+{"timestamp": "2026-06-29T22:28:09.355793Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 30.6 \u00b0C"}
+{"timestamp": "2026-06-29T22:28:09.403395Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 16.8 %"}
+{"timestamp": "2026-06-29T22:28:16.027846Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 960.65 ppm"}
+{"timestamp": "2026-06-29T22:28:40.210788Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1022.79 hPa"}
+{"timestamp": "2026-06-29T22:29:14.537418Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 2.61 \u00b0C"}
+{"timestamp": "2026-06-29T22:29:14.603810Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 12.55 %"}
+{"timestamp": "2026-06-29T22:29:17.762047Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 7.45 \u00b0C"}
+{"timestamp": "2026-06-29T22:29:21.119773Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T22:30:03.390133Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T22:30:30.312782Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 28.13 \u00b0C"}
+{"timestamp": "2026-06-29T22:30:37.950472Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 800.38 ppm"}
+{"timestamp": "2026-06-29T22:30:54.902391Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 8.88 \u00b0C"}
+{"timestamp": "2026-06-29T22:30:55.057432Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 775.03 ppm"}
+{"timestamp": "2026-06-29T22:31:02.093131Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T22:31:05.974372Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 68.81 %"}
+{"timestamp": "2026-06-29T22:31:16.713709Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1022.62 hPa"}
+{"timestamp": "2026-06-29T22:31:23.484035Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 960.53 ppm"}
+{"timestamp": "2026-06-29T22:32:00.350226Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 7.5 \u00b0C"}
+{"timestamp": "2026-06-29T22:32:12.313730Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 31.51 \u00b0C"}
+{"timestamp": "2026-06-29T22:32:39.082937Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T22:32:48.649710Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 3.26 \u00b0C"}
+{"timestamp": "2026-06-29T22:33:17.990134Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 2.08 \u00b0C"}
+{"timestamp": "2026-06-29T22:33:18.143634Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 893.3 ppm"}
+{"timestamp": "2026-06-29T22:33:28.991912Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 805.51 ppm"}
+{"timestamp": "2026-06-29T22:33:35.339609Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 59.14 %"}
+{"timestamp": "2026-06-29T22:34:00.435896Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1021.94 hPa"}
+{"timestamp": "2026-06-29T22:34:11.016655Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 991.13 hPa"}
+{"timestamp": "2026-06-29T22:35:10.483091Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 985.62 hPa"}
+{"timestamp": "2026-06-29T22:35:18.009751Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 3.26 \u00b0C"}
+{"timestamp": "2026-06-29T22:35:25.401994Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1018.38 hPa"}
+{"timestamp": "2026-06-29T22:35:49.018249Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 23.14 %"}
+{"timestamp": "2026-06-29T22:36:13.668286Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T22:36:16.742045Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 30.69 \u00b0C"}
+{"timestamp": "2026-06-29T22:36:26.556541Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 26.89 \u00b0C"}
+{"timestamp": "2026-06-29T22:36:26.663362Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1021.37 hPa"}
+{"timestamp": "2026-06-29T22:36:43.063828Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 63.07 %"}
+{"timestamp": "2026-06-29T22:37:33.478626Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 30.32 \u00b0C"}
+{"timestamp": "2026-06-29T22:37:40.649633Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 30.81 \u00b0C"}
+{"timestamp": "2026-06-29T22:37:51.699546Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 1031.35 ppm"}
+{"timestamp": "2026-06-29T22:37:58.129361Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 24.98 \u00b0C"}
+{"timestamp": "2026-06-29T22:37:58.234049Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1014.74 hPa"}
+{"timestamp": "2026-06-29T22:38:14.338860Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 25.65 \u00b0C"}
+{"timestamp": "2026-06-29T22:38:17.599305Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 29.61 \u00b0C"}
+{"timestamp": "2026-06-29T22:38:20.962332Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1021.56 hPa"}
+{"timestamp": "2026-06-29T22:38:24.978588Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T22:38:31.627422Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 59.11 %"}
+{"timestamp": "2026-06-29T22:39:05.819148Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 6.38 \u00b0C"}
+{"timestamp": "2026-06-29T22:39:39.786812Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 992.49 hPa"}
+{"timestamp": "2026-06-29T22:40:08.509449Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 26.92 \u00b0C"}
+{"timestamp": "2026-06-29T22:40:12.358142Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T22:40:53.216397Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 991.43 hPa"}
+{"timestamp": "2026-06-29T22:41:02.741286Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 5.12 \u00b0C"}
+{"timestamp": "2026-06-29T22:41:05.960416Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 25.29 \u00b0C"}
+{"timestamp": "2026-06-29T22:41:09.676240Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 21.91 %"}
+{"timestamp": "2026-06-29T22:41:13.912823Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 6.93 \u00b0C"}
+{"timestamp": "2026-06-29T22:41:17.461587Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1022.32 hPa"}
+{"timestamp": "2026-06-29T22:41:20.612590Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 8.12 \u00b0C"}
+{"timestamp": "2026-06-29T22:41:20.705935Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 986.62 hPa"}
+{"timestamp": "2026-06-29T22:41:52.307524Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T22:41:56.085058Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 993.72 hPa"}
+{"timestamp": "2026-06-29T22:42:06.353122Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 9.1 \u00b0C"}
+{"timestamp": "2026-06-29T22:42:13.492070Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T22:42:19.761121Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 26.87 \u00b0C"}
+{"timestamp": "2026-06-29T22:42:39.538034Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 61.84 %"}
+{"timestamp": "2026-06-29T22:42:46.367325Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1021.32 hPa"}
+{"timestamp": "2026-06-29T22:43:01.270180Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T22:43:04.383853Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 62.5 %"}
+{"timestamp": "2026-06-29T22:43:41.780629Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 986.53 hPa"}
+{"timestamp": "2026-06-29T22:43:51.403504Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1019.4 hPa"}
+{"timestamp": "2026-06-29T22:44:14.933114Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 28.14 \u00b0C"}
+{"timestamp": "2026-06-29T22:44:39.900513Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T22:45:17.334170Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 26.48 \u00b0C"}
+{"timestamp": "2026-06-29T22:45:27.394257Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 814.99 ppm"}
+{"timestamp": "2026-06-29T22:45:51.303750Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1013.95 hPa"}
+{"timestamp": "2026-06-29T22:46:04.466679Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 65.1 %"}
+{"timestamp": "2026-06-29T22:46:39.976226Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 14.66 %"}
+{"timestamp": "2026-06-29T22:46:57.302991Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 958.68 ppm"}
+{"timestamp": "2026-06-29T22:47:04.319345Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 69.49 %"}
+{"timestamp": "2026-06-29T22:47:11.435465Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 19.24 %"}
+{"timestamp": "2026-06-29T22:48:03.510975Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 59.97 %"}
+{"timestamp": "2026-06-29T22:48:10.548779Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 68.37 %"}
+{"timestamp": "2026-06-29T22:48:36.706725Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 64.31 %"}
+{"timestamp": "2026-06-29T22:48:57.208615Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 13.24 %"}
+{"timestamp": "2026-06-29T22:49:07.597335Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 54.24 %"}
+{"timestamp": "2026-06-29T22:49:15.476535Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 56.15 %"}
+{"timestamp": "2026-06-29T22:50:04.599064Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 985.19 hPa"}
+{"timestamp": "2026-06-29T22:50:11.780893Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 980.46 ppm"}
+{"timestamp": "2026-06-29T22:50:18.521715Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 859.74 ppm"}
+{"timestamp": "2026-06-29T22:50:55.927304Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 63.78 %"}
+{"timestamp": "2026-06-29T22:51:03.851706Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 913.68 ppm"}
+{"timestamp": "2026-06-29T22:51:42.464951Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 871.85 ppm"}
+{"timestamp": "2026-06-29T22:52:18.374596Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 29.5 \u00b0C"}
+{"timestamp": "2026-06-29T22:52:36.590263Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 1034.89 ppm"}
+{"timestamp": "2026-06-29T22:53:15.023536Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 990.95 hPa"}
+{"timestamp": "2026-06-29T22:53:21.465874Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1018.77 hPa"}
+{"timestamp": "2026-06-29T22:53:28.513771Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 991.94 hPa"}
+{"timestamp": "2026-06-29T22:53:31.621575Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 9.09 \u00b0C"}
+{"timestamp": "2026-06-29T22:53:31.733914Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1018.89 hPa"}
+{"timestamp": "2026-06-29T22:53:45.631006Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 4.65 \u00b0C"}
+{"timestamp": "2026-06-29T22:53:52.270918Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1019.73 hPa"}
+{"timestamp": "2026-06-29T22:54:34.176094Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 1120.61 ppm"}
+{"timestamp": "2026-06-29T22:54:51.037678Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 988.54 hPa"}
+{"timestamp": "2026-06-29T22:54:54.166671Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 27.34 \u00b0C"}
+{"timestamp": "2026-06-29T22:55:29.888517Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 23.47 %"}
+{"timestamp": "2026-06-29T22:55:47.237032Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1019.74 hPa"}
+{"timestamp": "2026-06-29T22:55:50.448635Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 990.35 hPa"}
+{"timestamp": "2026-06-29T22:56:34.049039Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 26.75 \u00b0C"}
+{"timestamp": "2026-06-29T22:57:07.391612Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 26.89 \u00b0C"}
+{"timestamp": "2026-06-29T22:57:40.844854Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 14.04 %"}
+{"timestamp": "2026-06-29T22:58:07.817538Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1021.14 hPa"}
+{"timestamp": "2026-06-29T22:58:22.174535Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T22:58:25.731985Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 8.33 \u00b0C"}
+{"timestamp": "2026-06-29T22:58:45.894772Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 30.49 \u00b0C"}
+{"timestamp": "2026-06-29T22:58:56.781828Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 947.81 ppm"}
+{"timestamp": "2026-06-29T22:59:03.058760Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 7.41 \u00b0C"}
+{"timestamp": "2026-06-29T22:59:34.062138Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 29.91 \u00b0C"}
+{"timestamp": "2026-06-29T23:00:04.762294Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T23:00:21.456346Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 65.19 %"}
+{"timestamp": "2026-06-29T23:00:24.870303Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T23:00:28.020732Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 992.08 hPa"}
+{"timestamp": "2026-06-29T23:00:35.078660Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1019.45 hPa"}
+{"timestamp": "2026-06-29T23:00:38.189468Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 28.35 \u00b0C"}
+{"timestamp": "2026-06-29T23:00:56.797669Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 1015.22 ppm"}
+{"timestamp": "2026-06-29T23:01:00.043125Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T23:01:03.153433Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 60.08 %"}
+{"timestamp": "2026-06-29T23:01:12.846102Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 18.49 %"}
+{"timestamp": "2026-06-29T23:01:24.263389Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T23:01:41.340017Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1022.9 hPa"}
+{"timestamp": "2026-06-29T23:01:51.131420Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 990.64 hPa"}
+{"timestamp": "2026-06-29T23:01:58.119043Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 11.69 %"}
+{"timestamp": "2026-06-29T23:02:01.397811Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 986.96 hPa"}
+{"timestamp": "2026-06-29T23:02:08.207950Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 980.93 ppm"}
+{"timestamp": "2026-06-29T23:02:28.981495Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 905.19 ppm"}
+{"timestamp": "2026-06-29T23:02:45.457735Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1019.7 hPa"}
+{"timestamp": "2026-06-29T23:02:48.978742Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1013.93 hPa"}
+{"timestamp": "2026-06-29T23:03:03.525096Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 4.07 \u00b0C"}
+{"timestamp": "2026-06-29T23:03:30.274017Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 31.57 \u00b0C"}
+{"timestamp": "2026-06-29T23:03:54.281412Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 17.26 %"}
+{"timestamp": "2026-06-29T23:05:00.261432Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 31.7 \u00b0C"}
+{"timestamp": "2026-06-29T23:05:04.049882Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 30.36 \u00b0C"}
+{"timestamp": "2026-06-29T23:05:13.819661Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1019.11 hPa"}
+{"timestamp": "2026-06-29T23:05:27.897859Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 62.39 %"}
+{"timestamp": "2026-06-29T23:06:31.213094Z", "level": "INFO", "module": "main", "message": "Sensor generator started, update interval: 3s"}
+{"timestamp": "2026-06-29T23:06:44.843272Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 26.09 \u00b0C"}
+{"timestamp": "2026-06-29T23:06:44.901042Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 63.44 %"}
+{"timestamp": "2026-06-29T23:06:55.076591Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 24.13 %"}
+{"timestamp": "2026-06-29T23:06:58.348697Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 986.17 hPa"}
+{"timestamp": "2026-06-29T23:07:01.542149Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 986.67 hPa"}
+{"timestamp": "2026-06-29T23:07:44.779636Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 792.89 ppm"}
+{"timestamp": "2026-06-29T23:09:04.812281Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 62.64 %"}
+{"timestamp": "2026-06-29T23:09:36.109519Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 992.38 hPa"}
+{"timestamp": "2026-06-29T23:09:39.371577Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T23:09:50.086827Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T23:09:56.493759Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 993.81 hPa"}
+{"timestamp": "2026-06-29T23:10:18.129928Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T23:10:25.079060Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 25.16 \u00b0C"}
+{"timestamp": "2026-06-29T23:10:32.579168Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 985.64 hPa"}
+{"timestamp": "2026-06-29T23:10:39.740455Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 1022.04 ppm"}
+{"timestamp": "2026-06-29T23:10:43.556112Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T23:10:54.010481Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 984.51 hPa"}
+{"timestamp": "2026-06-29T23:10:57.226474Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 989.25 hPa"}
+{"timestamp": "2026-06-29T23:11:01.356536Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 1137.56 ppm"}
+{"timestamp": "2026-06-29T23:11:09.647556Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1020.68 hPa"}
+{"timestamp": "2026-06-29T23:11:16.978003Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T23:11:30.624552Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 63.62 %"}
+{"timestamp": "2026-06-29T23:11:43.816730Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 8.35 \u00b0C"}
+{"timestamp": "2026-06-29T23:12:29.150282Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1024.07 hPa"}
+{"timestamp": "2026-06-29T23:12:46.325237Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 6.55 \u00b0C"}
+{"timestamp": "2026-06-29T23:13:03.435576Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 66.64 %"}
+{"timestamp": "2026-06-29T23:13:58.578546Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 994.15 hPa"}
+{"timestamp": "2026-06-29T23:14:01.722838Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 62.35 %"}
+{"timestamp": "2026-06-29T23:14:21.779120Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 993.29 hPa"}
+{"timestamp": "2026-06-29T23:14:47.912045Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 61.69 %"}
+{"timestamp": "2026-06-29T23:15:17.524014Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 30.84 \u00b0C"}
+{"timestamp": "2026-06-29T23:15:48.371818Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 5.82 \u00b0C"}
+{"timestamp": "2026-06-29T23:15:48.526162Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 856.86 ppm"}
+{"timestamp": "2026-06-29T23:15:56.159620Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 985.67 hPa"}
+{"timestamp": "2026-06-29T23:16:41.100534Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 20.42 %"}
+{"timestamp": "2026-06-29T23:16:44.260625Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 6.75 \u00b0C"}
+{"timestamp": "2026-06-29T23:17:40.370977Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 12.27 %"}
+{"timestamp": "2026-06-29T23:17:51.268831Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 1081.01 ppm"}
+{"timestamp": "2026-06-29T23:18:00.876893Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 60.38 %"}
+{"timestamp": "2026-06-29T23:18:18.249968Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 58.19 %"}
+{"timestamp": "2026-06-29T23:19:09.712257Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 30.83 \u00b0C"}
+{"timestamp": "2026-06-29T23:19:16.285345Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 988.31 ppm"}
+{"timestamp": "2026-06-29T23:19:40.773100Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 18.1 %"}
+{"timestamp": "2026-06-29T23:19:53.677056Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1018.34 hPa"}
+{"timestamp": "2026-06-29T23:20:34.495018Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T23:20:41.691572Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 30.36 \u00b0C"}
+{"timestamp": "2026-06-29T23:20:55.767062Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 25.78 \u00b0C"}
+{"timestamp": "2026-06-29T23:21:02.871843Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 1116.8 ppm"}
+{"timestamp": "2026-06-29T23:21:51.377714Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 25.35 \u00b0C"}
+{"timestamp": "2026-06-29T23:22:07.261991Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 989.12 hPa"}
+{"timestamp": "2026-06-29T23:23:59.966620Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 25.27 \u00b0C"}
+{"timestamp": "2026-06-29T23:24:00.014817Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 64.54 %"}
+{"timestamp": "2026-06-29T23:24:10.243413Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 8.13 \u00b0C"}
+{"timestamp": "2026-06-29T23:24:10.398024Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 821.83 ppm"}
+{"timestamp": "2026-06-29T23:24:31.654788Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 26.72 \u00b0C"}
+{"timestamp": "2026-06-29T23:24:41.687134Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 58.65 %"}
+{"timestamp": "2026-06-29T23:24:41.734366Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 985.59 hPa"}
+{"timestamp": "2026-06-29T23:24:58.777828Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1016.32 hPa"}
+{"timestamp": "2026-06-29T23:25:01.885599Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 30.71 \u00b0C"}
+{"timestamp": "2026-06-29T23:25:19.180037Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 30.04 \u00b0C"}
+{"timestamp": "2026-06-29T23:25:38.126177Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 68.98 %"}
+{"timestamp": "2026-06-29T23:26:12.471527Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 24.48 %"}
+{"timestamp": "2026-06-29T23:26:15.792155Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 55.09 %"}
+{"timestamp": "2026-06-29T23:26:15.898482Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T23:26:28.072769Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 13.25 %"}
+{"timestamp": "2026-06-29T23:27:10.366382Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 987.96 hPa"}
+{"timestamp": "2026-06-29T23:27:17.516524Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 4.84 \u00b0C"}
+{"timestamp": "2026-06-29T23:27:31.268433Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 988.55 hPa"}
+{"timestamp": "2026-06-29T23:27:47.220359Z", "level": "INFO", "module": "main", "message": "Sensor generator started, update interval: 3s"}
+{"timestamp": "2026-06-29T23:28:37.278397Z", "level": "INFO", "module": "main", "message": "Sensor generator started, update interval: 3s"}
+{"timestamp": "2026-06-29T23:29:33.691336Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 69.16 %"}
+{"timestamp": "2026-06-29T23:29:56.376001Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 17.06 %"}
+{"timestamp": "2026-06-29T23:29:56.423505Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 986.69 hPa"}
+{"timestamp": "2026-06-29T23:29:56.472607Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 935.1 ppm"}
+{"timestamp": "2026-06-29T23:30:37.036082Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 12.63 %"}
+{"timestamp": "2026-06-29T23:31:15.442352Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 7.33 \u00b0C"}
+{"timestamp": "2026-06-29T23:31:19.707289Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 28.66 \u00b0C"}
+{"timestamp": "2026-06-29T23:31:19.861091Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T23:31:27.611163Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 4.61 \u00b0C"}
+{"timestamp": "2026-06-29T23:32:46.213846Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 1016.83 ppm"}
+{"timestamp": "2026-06-29T23:33:03.251485Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 4.01 \u00b0C"}
+{"timestamp": "2026-06-29T23:33:51.363284Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 8.6 \u00b0C"}
+{"timestamp": "2026-06-29T23:33:51.516864Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 852.38 ppm"}
+{"timestamp": "2026-06-29T23:34:03.306273Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1015.2 hPa"}
+{"timestamp": "2026-06-29T23:34:06.566238Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T23:34:25.654955Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 24.91 \u00b0C"}
+{"timestamp": "2026-06-29T23:34:32.128838Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 31.21 \u00b0C"}
+{"timestamp": "2026-06-29T23:34:32.227500Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 983.88 hPa"}
+{"timestamp": "2026-06-29T23:34:36.449683Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 7.58 \u00b0C"}
+{"timestamp": "2026-06-29T23:35:20.169575Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 1031.76 ppm"}
+{"timestamp": "2026-06-29T23:35:38.239732Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 16.09 %"}
+{"timestamp": "2026-06-29T23:36:10.283938Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 7.61 \u00b0C"}
+{"timestamp": "2026-06-29T23:36:26.432817Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 27.96 \u00b0C"}
+{"timestamp": "2026-06-29T23:36:26.480131Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 16.83 %"}
+{"timestamp": "2026-06-29T23:36:26.538873Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 990.92 hPa"}
+{"timestamp": "2026-06-29T23:37:13.853334Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1019.31 hPa"}
+{"timestamp": "2026-06-29T23:37:13.900810Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T23:37:27.588744Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 835.66 ppm"}
+{"timestamp": "2026-06-29T23:37:30.705035Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 11.64 %"}
+{"timestamp": "2026-06-29T23:37:54.713268Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 1063.79 ppm"}
+{"timestamp": "2026-06-29T23:38:11.013301Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 985.96 hPa"}
+{"timestamp": "2026-06-29T23:38:24.460792Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 1099.05 ppm"}
+{"timestamp": "2026-06-29T23:38:34.137424Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 22.21 %"}
+{"timestamp": "2026-06-29T23:38:37.468876Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1016.25 hPa"}
+{"timestamp": "2026-06-29T23:38:40.639699Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 55.65 %"}
+{"timestamp": "2026-06-29T23:38:47.180901Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T23:38:53.636344Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 62.46 %"}
+{"timestamp": "2026-06-29T23:39:02.354413Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 67.27 %"}
+{"timestamp": "2026-06-29T23:39:06.604840Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 19.67 %"}
+{"timestamp": "2026-06-29T23:39:18.590150Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 15.53 %"}
+{"timestamp": "2026-06-29T23:39:33.992427Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 982.8 hPa"}
+{"timestamp": "2026-06-29T23:39:49.830335Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 26.05 \u00b0C"}
+{"timestamp": "2026-06-29T23:40:12.451130Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 24.47 \u00b0C"}
+{"timestamp": "2026-06-29T23:40:15.670771Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 28.59 \u00b0C"}
+{"timestamp": "2026-06-29T23:40:31.346724Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 31.74 \u00b0C"}
+{"timestamp": "2026-06-29T23:40:31.483266Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 984.85 hPa"}
+{"timestamp": "2026-06-29T23:40:52.713194Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 31.25 \u00b0C"}
+{"timestamp": "2026-06-29T23:40:52.760753Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 66.27 %"}
+{"timestamp": "2026-06-29T23:41:00.095941Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 7.83 \u00b0C"}
+{"timestamp": "2026-06-29T23:41:19.406125Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 68.77 %"}
+{"timestamp": "2026-06-29T23:41:34.072189Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 15.62 %"}
+{"timestamp": "2026-06-29T23:41:39.053515Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1015.27 hPa"}
+{"timestamp": "2026-06-29T23:42:27.941004Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T23:43:08.672601Z", "level": "INFO", "module": "main", "message": "Sensor generator started, update interval: 3s"}
+{"timestamp": "2026-06-29T23:43:57.093507Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 841.32 ppm"}
+{"timestamp": "2026-06-29T23:44:43.306597Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 984.14 hPa"}
+{"timestamp": "2026-06-29T23:45:17.217468Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 1143.08 ppm"}
+{"timestamp": "2026-06-29T23:45:30.253690Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 67.05 %"}
+{"timestamp": "2026-06-29T23:45:45.066924Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1022.35 hPa"}
+{"timestamp": "2026-06-29T23:45:58.440270Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 9.72 %"}
+{"timestamp": "2026-06-29T23:46:05.464528Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 25.13 \u00b0C"}
+{"timestamp": "2026-06-29T23:47:02.794124Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 7.4 \u00b0C"}
+{"timestamp": "2026-06-29T23:47:16.514458Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1015.55 hPa"}
+{"timestamp": "2026-06-29T23:47:26.497253Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 986.53 hPa"}
+{"timestamp": "2026-06-29T23:47:48.903394Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 8.57 \u00b0C"}
+{"timestamp": "2026-06-29T23:47:48.957511Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 57.75 %"}
+{"timestamp": "2026-06-29T23:48:03.432939Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 881.02 ppm"}
+{"timestamp": "2026-06-29T23:48:15.603531Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1020.35 hPa"}
+{"timestamp": "2026-06-29T23:48:15.662174Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 836.38 ppm"}
+{"timestamp": "2026-06-29T23:48:22.689559Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 25.12 \u00b0C"}
+{"timestamp": "2026-06-29T23:48:36.598832Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 8.3 \u00b0C"}
+{"timestamp": "2026-06-29T23:48:52.598774Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 14.79 %"}
+{"timestamp": "2026-06-29T23:49:35.981404Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 984.98 hPa"}
+{"timestamp": "2026-06-29T23:49:37.515015Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 29.49 \u00b0C"}
+{"timestamp": "2026-06-29T23:49:48.016329Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 25.68 \u00b0C"}
+{"timestamp": "2026-06-29T23:49:49.263351Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T23:49:51.500537Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 8.48 \u00b0C"}
+{"timestamp": "2026-06-29T23:50:39.258877Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 894.92 ppm"}
+{"timestamp": "2026-06-29T23:50:39.804619Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 6.08 \u00b0C"}
+{"timestamp": "2026-06-29T23:50:42.544818Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 26.27 \u00b0C"}
+{"timestamp": "2026-06-29T23:50:44.692556Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 6.97 \u00b0C"}
+{"timestamp": "2026-06-29T23:50:45.689069Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 840.93 ppm"}
+{"timestamp": "2026-06-29T23:50:46.533522Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 6.66 \u00b0C"}
+{"timestamp": "2026-06-29T23:50:48.093792Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 29.68 \u00b0C"}
+{"timestamp": "2026-06-29T23:50:49.677870Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 8.37 \u00b0C"}
+{"timestamp": "2026-06-29T23:50:51.228858Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 8.46 \u00b0C"}
+{"timestamp": "2026-06-29T23:50:55.316035Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T23:51:05.861312Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 27.36 \u00b0C"}
+{"timestamp": "2026-06-29T23:51:05.966510Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1018.96 hPa"}
+{"timestamp": "2026-06-29T23:51:16.621817Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 15.55 %"}
+{"timestamp": "2026-06-29T23:51:46.576470Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 987.76 hPa"}
+{"timestamp": "2026-06-29T23:51:49.840452Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 1039.34 ppm"}
+{"timestamp": "2026-06-29T23:52:27.274627Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 5.03 \u00b0C"}
+{"timestamp": "2026-06-29T23:52:30.491244Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 7.58 \u00b0C"}
+{"timestamp": "2026-06-29T23:52:40.341905Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 31.85 \u00b0C"}
+{"timestamp": "2026-06-29T23:53:14.620018Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T23:53:24.516297Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 988.11 hPa"}
+{"timestamp": "2026-06-29T23:53:27.629409Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 9.29 \u00b0C"}
+{"timestamp": "2026-06-29T23:53:27.686617Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 55.65 %"}
+{"timestamp": "2026-06-29T23:53:42.189537Z", "level": "INFO", "module": "main", "message": "Sensor generator started, update interval: 3s"}
+{"timestamp": "2026-06-29T23:53:53.955675Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 27.92 \u00b0C"}
+{"timestamp": "2026-06-29T23:53:54.014615Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 8.31 \u00b0C"}
+{"timestamp": "2026-06-29T23:53:54.072859Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 9.35 \u00b0C"}
+{"timestamp": "2026-06-29T23:53:54.130815Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 29.44 \u00b0C"}
+{"timestamp": "2026-06-29T23:53:54.189207Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 28.07 \u00b0C"}
+{"timestamp": "2026-06-29T23:53:54.247160Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 28.0 \u00b0C"}
+{"timestamp": "2026-06-29T23:53:54.305390Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 9.38 \u00b0C"}
+{"timestamp": "2026-06-29T23:53:54.380063Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 3.67 \u00b0C"}
+{"timestamp": "2026-06-29T23:53:54.437986Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 9.12 \u00b0C"}
+{"timestamp": "2026-06-29T23:53:54.496197Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 31.07 \u00b0C"}
+{"timestamp": "2026-06-29T23:54:40.879771Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 7.23 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:13.410209Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 25.45 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:25.809446Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 4.64 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:26.042503Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 16.92 %"}
+{"timestamp": "2026-06-29T23:55:26.164927Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T23:55:29.542871Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-29T23:55:35.040832Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 3.96 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:35.132123Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 5.8 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:35.190229Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 5.63 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:35.250378Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 8.58 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:35.307548Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 6.32 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:35.365577Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 30.56 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:35.862810Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 7.93 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:36.277372Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 25.35 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:36.352752Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 4.05 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:36.410898Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 29.87 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:38.792585Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 29.57 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:38.906302Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 24.7 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:38.965417Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 6.0 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:39.023411Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 31.32 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:39.081692Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 29.31 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:39.140437Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 29.21 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:39.198086Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 31.37 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:39.256277Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 28.17 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:39.317613Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 30.2 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:39.382292Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 5.66 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:41.539780Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 6.23 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:41.597904Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 2.48 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:41.658891Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 27.43 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:41.715336Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 6.12 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:41.773427Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 2.04 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:41.832468Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 27.44 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:41.889720Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 7.38 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:41.947986Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 28.48 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:42.006046Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 4.48 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:42.065176Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 8.15 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:44.052906Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 27.87 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:44.122082Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 5.36 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:44.180324Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 28.73 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:44.247226Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 4.37 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:44.308481Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 24.6 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:44.366922Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 27.79 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:44.425079Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 5.71 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:44.483160Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 31.08 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:44.542241Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 2.66 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:44.622484Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 3.05 \u00b0C"}
+{"timestamp": "2026-06-29T23:55:51.807656Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 2.67 \u00b0C"}
+{"timestamp": "2026-06-29T23:56:05.074968Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 6.43 \u00b0C"}
+{"timestamp": "2026-06-29T23:56:19.103766Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 988.7 hPa"}
+{"timestamp": "2026-06-29T23:57:01.136849Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 984.64 hPa"}
+{"timestamp": "2026-06-29T23:57:04.324383Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 7.29 \u00b0C"}
+{"timestamp": "2026-06-29T23:57:25.714038Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 28.36 \u00b0C"}
+{"timestamp": "2026-06-29T23:57:40.104113Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 809.74 ppm"}
+{"timestamp": "2026-06-29T23:58:21.616805Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1018.85 hPa"}
+{"timestamp": "2026-06-29T23:58:31.623018Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 17.71 %"}
+{"timestamp": "2026-06-29T23:58:40.505426Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 17.01 %"}
+{"timestamp": "2026-06-29T23:58:48.015004Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 24.97 \u00b0C"}
+{"timestamp": "2026-06-29T23:58:48.073483Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 17.88 %"}
+{"timestamp": "2026-06-29T23:59:01.082966Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 30.74 \u00b0C"}
+{"timestamp": "2026-06-29T23:59:08.854096Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1021.82 hPa"}
+{"timestamp": "2026-06-29T23:59:08.913201Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 991.66 ppm"}
+{"timestamp": "2026-06-29T23:59:15.326900Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 4.17 \u00b0C"}
+{"timestamp": "2026-06-29T23:59:18.654208Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 30.11 \u00b0C"}
+{"timestamp": "2026-06-29T23:59:25.298898Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 27.39 \u00b0C"}
+{"timestamp": "2026-06-29T23:59:37.435268Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 8.54 \u00b0C"}
+{"timestamp": "2026-06-29T23:59:39.689151Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 8.39 \u00b0C"}
+{"timestamp": "2026-06-29T23:59:41.107223Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 3.49 \u00b0C"}
+{"timestamp": "2026-06-29T23:59:41.928804Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 9.22 \u00b0C"}
+{"timestamp": "2026-06-29T23:59:41.997949Z", "level": "WARNING", "module": "main", "message": "Manual anomaly triggered on temperature: 30.61 \u00b0C"}
+{"timestamp": "2026-06-29T23:59:45.633284Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-30T00:00:09.659151Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1012.22 hPa"}
+{"timestamp": "2026-06-30T00:00:12.829309Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 68.29 %"}
+{"timestamp": "2026-06-30T00:00:32.100508Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-30T00:01:22.756499Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-30T00:01:35.570492Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 4.65 \u00b0C"}
+{"timestamp": "2026-06-30T00:01:55.271810Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 300 ppm"}
+{"timestamp": "2026-06-30T00:02:11.251262Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 7.79 \u00b0C"}
+{"timestamp": "2026-06-30T00:02:39.398880Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 31.27 \u00b0C"}
+{"timestamp": "2026-06-30T00:02:42.628597Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 5.25 \u00b0C"}
+{"timestamp": "2026-06-30T00:02:54.523573Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 820.48 ppm"}
+{"timestamp": "2026-06-30T00:02:57.740208Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 936.71 ppm"}
+{"timestamp": "2026-06-30T00:03:09.341009Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 24.23 \u00b0C"}
+{"timestamp": "2026-06-30T00:03:33.003606Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 990.68 hPa"}
+{"timestamp": "2026-06-30T00:04:13.566558Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1014.48 hPa"}
+{"timestamp": "2026-06-30T00:04:41.239229Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 883.76 ppm"}
+{"timestamp": "2026-06-30T00:04:48.919536Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on pressure: 1020.8 hPa"}
+{"timestamp": "2026-06-30T00:04:52.207313Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on co2: 883.17 ppm"}
+{"timestamp": "2026-06-30T00:05:14.384649Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on temperature: 4.67 \u00b0C"}
+{"timestamp": "2026-06-30T00:05:14.442732Z", "level": "WARNING", "module": "main", "message": "Anomaly detected on humidity: 16.71 %"}

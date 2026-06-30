@@ -1,0 +1,12 @@
+﻿services:
+  app:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      - FASTAPI_ENV=development
+      - ENABLE_SENSOR_GENERATOR=true
+      - UPDATE_INTERVAL=3
+      - ANOMALY_RATE=0.05
+      - LOG_FILE=/app/logs/app.log
+    volumes: ["./data:/app/data", "./logs:/app/logs"]
+    restart: unless-stopped

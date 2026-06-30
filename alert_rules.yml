@@ -1,0 +1,30 @@
+groups:
+  - name: sensors
+    interval: 30s
+    rules:
+      - alert: HighTemperature
+        expr: sensor_value{sensor="temperature"} > 25
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Temperature too high"
+          description: "Temperature is {{ $value }}°C (threshold 30°C)"
+
+      - alert: HighHumidity
+        expr: sensor_value{sensor="humidity"} > 80
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Humidity too high"
+          description: "Humidity is {{ $value }}% (threshold 80%)"
+
+      - alert: SensorDown
+        expr: time() - sensor_last_update_timestamp_seconds > 30
+        for: 0s
+        labels:
+          severity: critical
+        annotations:
+          summary: "Sensor {{ $labels.sensor }} not updating"
+          description: "Sensor {{ $labels.sensor }} hasn't updated for more than 30 seconds"
